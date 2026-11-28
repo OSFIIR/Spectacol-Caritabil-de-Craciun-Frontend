@@ -1,0 +1,71 @@
+.team-carusel {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 60px) clamp(0px, 4vw, 80px) clamp(40px, 6vw, 80px);
+  box-sizing: border-box;
+}
+
+.team-heading {
+  margin: 0 0 clamp(8px, 2vw, 24px);
+  padding: 16px;
+  font-family: var(--font-title);
+  font-size: clamp(36px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.12;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--secondary-color-first);
+}
+
+
+.carusel-wrap {
+  position: relative;
+  padding: 0 clamp(16px, 5vw, 72px);
+  box-sizing: border-box;
+
+  --swiper-theme-color: var(--primary-accents);
+  --swiper-navigation-size: clamp(20px, 2.4vw, 28px);
+  --swiper-navigation-sides-offset: clamp(4px, 1.5vw, 20px);
+  --swiper-pagination-bullet-inactive-color: var(--secondary-color-first);
+  --swiper-pagination-bullet-inactive-opacity: 0.35;
+  --swiper-pagination-bullet-size: clamp(8px, 1vw, 10px);
+  --swiper-pagination-bullet-horizontal-gap: clamp(4px, 0.6vw, 6px);
+}
+
+.carusel-wrap .swiper-button-prev,
+.carusel-wrap .swiper-button-next {
+  padding: 0;
+  border: none;
+  background: none;
+  appearance: none;
+  font: inherit;
+}
+
+.carusel-wrap .swiper-button-prev:focus-visible,
+.carusel-wrap .swiper-button-next:focus-visible {
+  outline: 2px solid var(--primary-accents);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.carusel {
+  padding: 10px 0 clamp(40px, 5vw, 56px);
+}
+
+.carusel .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+.carusel .team-card {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 480px) {
+  .carusel-wrap .swiper-button-prev,
+  .carusel-wrap .swiper-button-next {
+    display: none;
+  }
+}

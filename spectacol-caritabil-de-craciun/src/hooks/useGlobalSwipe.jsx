@@ -25,7 +25,7 @@ export const useGlobalSwipe = (onSwipeNext, onSwipePrev) => {
         const target = e.target;
         
         // Nu trecem la altă pagină dacă dăm swipe prin carusele
-        if (target.closest('.gallery-carousel') || target.closest('.carousel-track')) {
+        if (target.closest('.gallery-carousel, .carousel-track, .swiper')) {
           return; 
         }
 

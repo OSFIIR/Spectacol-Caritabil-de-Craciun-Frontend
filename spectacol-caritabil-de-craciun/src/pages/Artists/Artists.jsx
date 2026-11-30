@@ -9,9 +9,8 @@ const Artists = () => {
  return(
   <section className="artists-page">
     <ArtistIntro />
-    {/*<ArtistsCarousel />*/}
-    {/*<Schedule />*/}
-    <ComingSoon />
+    <ArtistsCarousel />
+    <Schedule />
   </section>
  );
 }

@@ -121,6 +121,10 @@ label {
     width: 110px;
     top: -45px;
   }
+
+  .send-btn {
+    align-self: center;
+  }
 }
 
 .send-btn:disabled {
